@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+:root {
+  --bg-page: #f8f8f6;
+  --bg-surface: #ffffff;
+  --ink-primary: #141413;
+  --ink-secondary: #52524d;
+  --border-subtle: #deded8;
+  --accent: #1d4ed8;
+}
+
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+}
